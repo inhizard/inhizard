@@ -2,11 +2,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 1 hr 55 mins
+Total Time: 2 hrs 46 mins
 
-Go     1 hr 52 mins          ████████████████████████▒   97.36 %
-HTML   2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.95 %
-YAML   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.70 %
+Go     2 hrs 28 mins         ██████████████████████▒░░   89.45 %
+HTML   16 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.06 %
+YAML   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 %
 ```
 
 <!--END_SECTION:waka-->
