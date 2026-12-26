@@ -1,4 +1,4 @@
-#### :computer: Моя активность за неделю
+#### :computer: Моя активность за 7 дней
 <!--START_SECTION:waka-->
 
 ```txt
