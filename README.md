@@ -2,10 +2,9 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 7 mins
+Total Time: 0 secs
 
-Go           7 mins                ████████████████████████▓   99.16 %
-Git Config   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.84 %
+Git Config   0 secs                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
